@@ -14,21 +14,6 @@ Complete **Python** and **MATLAB** numerical simulation suite for a three-phase 
 | DC voltage ripple | < 2% | < 1.5% | ✅ Verified |
 | Current-loop settling | < 100 ms | < 50 ms | ✅ Verified |
 
-## Python Quick Start (No MATLAB License Required!)
-
-You can run the full closed-loop simulation suite, execute all 7 test cases, generate plot dashboards, or launch an interactive web UI entirely in Python:
-
-```bash
-# 1. Run all 7 simulation cases & generate summary dashboards
-python run_100kw_simulation.py
-
-# 2. Run a specific case (e.g. Case 1 Nominal or Case 6 Reactive)
-python run_100kw_simulation.py --case 1
-python run_100kw_simulation.py --case 6
-
-# 3. Launch the Interactive Web App (Browser Dashboard at http://localhost:8050)
-python web_app.py
-```
 
 ## Python Architecture (`pyinverter/`)
 
@@ -55,5 +40,5 @@ Grid V/I  →  SRF-PLL  →  θ  →  abc→dq  →  [Iq_ref, Id_ref(from Vdc lo
       →  dq→αβ  →  SVPWM  →  Duty Cycles (Da, Db, Dc)  →  RK4 LCL Plant  →  Grid
 ```
 
-_Author: Faizan Raza — Electrical Engineer Intern, Bechtel India._
+
 
