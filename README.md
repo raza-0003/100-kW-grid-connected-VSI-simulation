@@ -39,6 +39,9 @@ Grid V/I  →  SRF-PLL  →  θ  →  abc→dq  →  [Iq_ref, Id_ref(from Vdc lo
       →  dq PI current control (+decoupling +feedforward +anti-windup)
       →  dq→αβ  →  SVPWM  →  Duty Cycles (Da, Db, Dc)  →  RK4 LCL Plant  →  Grid
 ```
+Simulation Results:
+<img width="1261" height="555" alt="image" src="https://github.com/user-attachments/assets/1ee496b6-82a5-422c-a8d4-d3f897719915" />
+
 
 
 
