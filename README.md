@@ -42,6 +42,9 @@ Grid V/I  →  SRF-PLL  →  θ  →  abc→dq  →  [Iq_ref, Id_ref(from Vdc lo
 Simulation Results:
 <img width="1261" height="555" alt="image" src="https://github.com/user-attachments/assets/1ee496b6-82a5-422c-a8d4-d3f897719915" />
 
+<img width="889" height="267" alt="image" src="https://github.com/user-attachments/assets/5bc3fd09-18b1-4955-8895-4fa1a92c2ae1" />
+
+
 
 
 
